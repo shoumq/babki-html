@@ -1,6 +1,6 @@
 (function () {
   const SESSION_ID = "user-1";
-  const API_URL = "http://127.0.0.1:8000/chat";
+  const API_URL = "http://45.95.235.124:8010/chat";
 
   const root = document.createElement("div");
   root.id = "ai-widget";
